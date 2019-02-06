@@ -4,5 +4,8 @@ This is the repo of SC 3082 "Sculpture Studio: Arduino" at the Minneapolis Colle
 
 The following wiki contains images/pdf links of class content.
 
+[Check out the main Arduino Playground with TONS of how-to/reference](https://playground.arduino.cc)
+---------------------------------------------------------------
+[soldering how-to that's pretty concise/helpful:](https://www.youtube.com/watch?v=Qps9woUGkvI)
 ---------------------------------------------------------------
 ![](https://itp.nyu.edu/physcomp/wp-content/uploads/hbridge_labpinout1.jpg)
