@@ -12,7 +12,4 @@ The following wiki contains images/pdf links of class content.
 ---------------------------------------------------------------
 ![](https://itp.nyu.edu/physcomp/wp-content/uploads/hbridge_labpinout1.jpg)
 ---------------------------------------------------------------
-[Little Soundie Hookup Guide!](learn.sparkfun.com/tutorials/little-soundie-audio-player-hookup-guide)
----------------------------------------------------------------
-[Voltage Regulator Datasheet -from the Sparkfun Beginner's Guide](https://www.sparkfun.com/datasheets/Components/LD1117V33.pdf)
----------------------------------------------------------------
+
