@@ -2,4 +2,4 @@
 ---------------------------------------------------------------
 [Voltage Regulator Datasheet -from the Sparkfun Beginner's Guide](https://www.sparkfun.com/datasheets/Components/LD1117V33.pdf)
 ---------------------------------------------------------------
-![](bseverns.studio.mcad.edu/3v3VoltageRegulator.jpg)
+![](bseverns.studio.mcad.edu/3v3VoltageRegulator)
