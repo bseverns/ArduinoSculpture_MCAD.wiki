@@ -12,4 +12,4 @@ The following wiki contains images/pdf links of class content.
 ---------------------------------------------------------------
 ![](https://itp.nyu.edu/physcomp/wp-content/uploads/hbridge_labpinout1.jpg)
 ---------------------------------------------------------------
-
+[Check out Digital Signal Processing projects!](http://www.amandaghassaei.com/projects/arduinodsp/)
