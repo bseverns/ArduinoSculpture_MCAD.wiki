@@ -17,7 +17,7 @@ Enable Soft Thru, without filtering (everything at the input is sent back).
 
 [Instructions on the long way around that we were taking in class](https://www.instructables.com/id/Turn-your-Arduino-Uno-into-an-USB-HID-Mididevice/)
 
-Here is a MIDI input/output circuit:
+Here is a MIDI input/output circuit -UART is a Digital Pin somewhere on your boards-:
 ![MIDI](https://www.midi.org/images/specs/midihw.gif)
 
 [Much in depth MIDI/Arduino](https://www.instructables.com/id/Send-and-Receive-MIDI-with-Arduino/)
