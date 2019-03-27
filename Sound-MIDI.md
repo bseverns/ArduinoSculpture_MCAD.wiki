@@ -17,4 +17,18 @@ Here is a MIDI input/output circuit:
 ![MIDI](https://www.midi.org/images/specs/midihw.gif)
 ----------------------------------
 Other Arduino Audio Things to add to projects [Instructables, mostly]
+
 [Arduino Synth](https://www.instructables.com/id/The-Arduino-Synthesizer/)
+
+[Tone Library](https://code.google.com/archive/p/rogue-code/wikis/ToneLibraryDocumentation.wiki)
+
+[Arduino Audio Input](https://www.instructables.com/id/Arduino-Audio-Input/) 
+- This one is from an account with loads of instructions one Digital Signal Processing with Arduino
+
+[Zeta Reticuli](https://www.instructables.com/id/Zeta-Reticuli-MIDI-controlled-10-band-EQ-and-mult-1/)
+- A really complex project that makes crazy sounds
+
+[Key Sampler](https://www.instructables.com/id/KeySampler/)
+- This uses PureData -an open source graphical programming environment- to trigger samples brought on by your Arduino inputs
+
+[Inspirational DJ Controller](https://www.instructables.com/id/PACMOD-MIDI-DJ-Controller/)
