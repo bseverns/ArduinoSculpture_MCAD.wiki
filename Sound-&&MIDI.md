@@ -13,8 +13,23 @@ In the setup() function of the Arduino, you must call the MIDI.begin() method. I
 Set the input channel at the argument given (if any, else 1).
 Enable Soft Thru, without filtering (everything at the input is sent back).
 
+[Another good/simple Arduino Library](https://github.com/tttapa/MIDI_controller)
+
+[Instructions on the long way around that we were taking in class](https://www.instructables.com/id/Turn-your-Arduino-Uno-into-an-USB-HID-Mididevice/)
+
 Here is a MIDI input/output circuit:
 ![MIDI](https://www.midi.org/images/specs/midihw.gif)
+
+[Much in depth MIDI/Arduino](https://www.instructables.com/id/Send-and-Receive-MIDI-with-Arduino/)
+- wow much complex
+
+[Inspirational DJ Controller](https://www.instructables.com/id/PACMOD-MIDI-DJ-Controller/)
+
+[Zeta Reticuli](https://www.instructables.com/id/Zeta-Reticuli-MIDI-controlled-10-band-EQ-and-mult-1/)
+- A really complex project that makes crazy sounds
+
+[If you wanted to use a Leonardo/Micro or other board with a atmega32u4 or ARM processor -RPi- for MIDI](https://www.arduino.cc/en/Reference/MIDIUSB)
+
 ----------------------------------
 Other Arduino Audio Things to add to projects [Instructables, mostly]
 
@@ -25,10 +40,7 @@ Other Arduino Audio Things to add to projects [Instructables, mostly]
 [Arduino Audio Input](https://www.instructables.com/id/Arduino-Audio-Input/) 
 - This one is from an account with loads of instructions one Digital Signal Processing with Arduino
 
-[Zeta Reticuli](https://www.instructables.com/id/Zeta-Reticuli-MIDI-controlled-10-band-EQ-and-mult-1/)
-- A really complex project that makes crazy sounds
-
 [Key Sampler](https://www.instructables.com/id/KeySampler/)
 - This uses PureData -an open source graphical programming environment- to trigger samples brought on by your Arduino inputs
 
-[Inspirational DJ Controller](https://www.instructables.com/id/PACMOD-MIDI-DJ-Controller/)
+[Audino Sequenceer](https://learn.sparkfun.com/tutorials/build-an-auduino-step-sequencer/all)
