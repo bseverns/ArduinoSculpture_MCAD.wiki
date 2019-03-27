@@ -17,3 +17,4 @@ Here is a MIDI input/output circuit:
 ![MIDI](https://www.midi.org/images/specs/midihw.gif)
 ----------------------------------
 Other Arduino Audio Things to add to projects [Instructables, mostly]
+[Arduino Synth](https://www.instructables.com/id/The-Arduino-Synthesizer/)
