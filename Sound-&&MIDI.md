@@ -50,4 +50,4 @@ Other Arduino Audio Things to add to projects [Instructables, mostly]
 [Key Sampler](https://www.instructables.com/id/KeySampler/)
 - This uses PureData -an open source graphical programming environment- to trigger samples brought on by your Arduino inputs
 
-[Audino Sequenceer](https://learn.sparkfun.com/tutorials/build-an-auduino-step-sequencer/all)
+[Audino Sequencer (you spelled Arduino wrong)](https://learn.sparkfun.com/tutorials/build-an-auduino-step-sequencer/all)
