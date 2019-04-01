@@ -1,6 +1,9 @@
 ## MIDI
 > MIDI is an industry standard music technology protocol that connects products from many different companies including digital musical instruments, computers, tablets, and smartphones. MIDI is used every day around the world by musicians, DJs, producers, educators, artists, and hobbyists to create, perform, learn, and share music and artistic works.
 
+**HAIRLESS SERIAL-MIDI CONVERSION SOFTWARE**
+(projectgus.github.io/hairless-midiserial/)
+
 [FortySevenEffects Arduino MIDI Library](https://github.com/FortySevenEffects/arduino_midi_library)
 --the cool thing about this library is that you don't have to do any of that confusing/bewildering ISP arduino stuff &&or sacrificing one of your boards because of a project you were curious about.
 
