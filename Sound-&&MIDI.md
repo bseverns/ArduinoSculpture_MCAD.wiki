@@ -34,7 +34,9 @@ Here is a MIDI input/output circuit -UART is a Digital Pin somewhere on your boa
 [If you wanted to use a Leonardo/Micro or other board with a atmega32u4 or ARM processor -RPi- for MIDI](https://www.arduino.cc/en/Reference/MIDIUSB)
 
 [Arduino/MIDI the "old" way](https://www.midi.org/articles-old/arduino-midi-output-basics)
+
 [Arduino ISP](https://www.arduino.cc/en/Tutorial/ArduinoISP)
+
 [Arduino MIDI hardware making](https://www.instructables.com/id/Arduino-USB-MIDI-Interface/)
 
 [Serial-MIDI converter software](http://spikenzielabs.com/SpikenzieLabs/Serial_MIDI.html)
