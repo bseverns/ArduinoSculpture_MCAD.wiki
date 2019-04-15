@@ -15,4 +15,5 @@ The following wiki contains images/pdf links of class content.
 [Check out Digital Signal Processing projects!](http://www.amandaghassaei.com/projects/arduinodsp/)
 
 ![](https://itp.nyu.edu/physcomp/wp-content/uploads/LabHighCurrentArduinoMotor_1_diode_bb.png)
+
 [NYU Class on physical computing/controlling stuff with Arduino](https://itp.nyu.edu/physcomp/labs/motors-and-transistors/using-a-transistor-to-control-high-current-loads-with-an-arduino/)
