@@ -1,1 +1,3 @@
 ![](https://cdn.sparkfun.com/r/600-600/assets/f/8/f/d/9/52713d5b757b7fc0658b4567.png)
+
+[TinyAVR](https://learn.sparkfun.com/tutorials/tiny-avr-programmer-hookup-guide/all#attiny85-use-hints)
