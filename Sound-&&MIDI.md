@@ -1,4 +1,6 @@
 ## MIDI
+[Check out High Low Tech for a super simple DAC] (http://highlowtech.org/?p=1963)
+
 > MIDI is an industry standard music technology protocol that connects products from many different companies including digital musical instruments, computers, tablets, and smartphones. MIDI is used every day around the world by musicians, DJs, producers, educators, artists, and hobbyists to create, perform, learn, and share music and artistic works.
 
 **HAIRLESS SERIAL-MIDI CONVERSION SOFTWARE**
