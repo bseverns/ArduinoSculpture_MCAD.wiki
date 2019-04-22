@@ -1,3 +1,5 @@
+**[Tiny DIY Amplifier]**(http://www.circuitbasics.com/build-a-great-sounding-audio-amplifier-with-bass-boost-from-the-lm386/)
+
 ## MIDI
 [Check out High Low Tech for a super simple DAC](http://highlowtech.org/?p=1963)
 
